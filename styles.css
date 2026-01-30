@@ -1,0 +1,100 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 0q;
+	padding: 0;
+}
+
+header {
+	background-color: #333;
+	color: #fff;
+	padding: 20px;
+	text-align: center;
+}
+
+nav {
+	background-color: #444;
+	padding: 10px;
+	text-align: center;
+}
+
+nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+nav li {
+	display: inline-block;
+	margin-right: 20px;
+}
+
+nav a {
+	color: #fff;
+	text-decoration: none;
+}
+
+main {
+	padding: 20px;
+}
+
+section {
+	background-color: #D3F1DF;
+	padding: 20px;
+	border-radius: 16px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#gallery img {
+	width: 200px;
+	height: 150px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+img {
+	margin: 10px;
+}
+
+footer {
+	background-color: #333;
+	color: #fff;
+	padding: 10px;
+	text-align: center;
+}
+.hadia{
+	width:60%;
+	height:60%;
+	margin: 10px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.icon{
+	height: 24px;
+}
+.float-container {
+    display: flex;
+}
+.float-child {
+    flex: 1;
+    border: 2px;
+}  
+.float-child:first-child {
+    margin-right: 20px;
+}
+.btn{
+	background: #0a0a0a;
+    background-image: -webkit-linear-gradient(top, black, grey);
+    background-image: -moz-linear-gradient(top,black, grey);
+    background-image: -ms-linear-gradient(top,black, grey);
+    background-image: -o-linear-gradient(top, black, grey);
+    background-image: linear-gradient(to bottom, black, grey);
+    -webkit-border-radius:8;
+    -moz-border-radius: 8;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+} 
+
